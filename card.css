@@ -1,0 +1,123 @@
+@font-face {
+            font-family: 'KerisBaeum';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-3@1.0/KERISBAEUM_L.woff2') format('woff2');
+            font-weight: 300;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'KerisBaeum';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-3@1.0/KERISBAEUM_R.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #fafafa;
+        }
+
+        header { 
+            font-family: KerisBaeum;
+            font-weight: 400;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        a{ 
+            font-family: KerisBaeum;
+            font-weight: 400;
+            color: #000;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        main {
+            background-color: rgb(251, 248, 220);
+            padding: 30px;
+            border-radius: 20px;
+            box-sizing: border-box;
+            display: flex;
+            gap: 30px; 
+            align-items: flex-start;
+        }
+
+        section {
+            flex: 1.5;
+            font-family: KerisBaeum;
+            font-weight: 300;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-family: KerisBaeum;
+            font-weight: 700;
+            font-size: 35px;
+            color: rgb(58, 74, 31);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        h3 { 
+            font-family: KerisBaeum;
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .img-container{
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .img1, .img2 {
+            flex: 1;
+            width: 50%; 
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        aside, .comment {
+            background-color: rgb(255, 255, 255);
+            border: 2px solid #e0e0e0;
+            padding: 25px 20px;
+            border-radius: 20px;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+
+        h4 {
+            font-family: KerisBaeum;
+            font-size: 24px;
+            font-weight: 700;
+            color: rgb(58, 74, 31);
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+        }
